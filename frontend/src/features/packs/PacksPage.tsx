@@ -10,7 +10,7 @@ export function PacksPage() {
       <PageIntro
         eyebrow="Game packs"
         title="Choose a pack and start a new streak."
-        body="Each pack is built around a single comparison rule and a static set of curated items. The combinations change, so the runs stay fresh."
+        body="These packs are loaded directly from the local JSON files in data/. Pick one and the game engine will generate endless pairings from the curated item set."
       />
       <section className="pack-grid">
         {packs.map((pack) => (

@@ -1,5 +1,5 @@
 import type { PackItem, ComparisonType } from "lib/pack-schema";
-import { formatPackValue } from "lib/pack-schema";
+import { formatPackValue, getItemVisualSeed } from "lib/pack-schema";
 
 type ComparisonCardProps = {
   item: PackItem;
@@ -16,16 +16,23 @@ export function ComparisonCard({
   revealValue,
   align = "left"
 }: ComparisonCardProps) {
-  const fallbackImage = `https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80`;
+  const visualSeed = getItemVisualSeed(item);
+  const hue = visualSeed % 360;
+  const accentHue = (hue + 48) % 360;
+  const visualStyle = {
+    background: `linear-gradient(135deg, hsla(${hue}, 78%, 90%, 0.92), hsla(${accentHue}, 84%, 82%, 0.96))`
+  };
 
   return (
     <article className={`comparison-card align-${align}`}>
-      <div className="comparison-image-wrap">
-        <img
-          className="comparison-image"
-          src={item.image_url ?? fallbackImage}
-          alt={item.title}
-        />
+      <div className="comparison-image-wrap comparison-poster" style={visualStyle}>
+        <span className="comparison-poster-label">
+          {item.chapter ?? "History pack"}
+        </span>
+        <strong className="comparison-poster-title">{item.title}</strong>
+        <span className="comparison-poster-meta">
+          {item.image_search_term ?? item.source_pdf ?? "Curated pack item"}
+        </span>
       </div>
       <div className="comparison-copy">
         <p className="eyebrow">{item.chapter ?? "Curated pack item"}</p>

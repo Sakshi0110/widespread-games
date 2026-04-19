@@ -4,7 +4,8 @@ const chronologyValueSchema = z.object({
   year: z.number(),
   month: z.number().min(1).max(12).optional(),
   day: z.number().min(1).max(31).optional(),
-  precision: z.enum(["year", "month", "day"]).default("year")
+  end_year: z.number().optional(),
+  precision: z.enum(["year", "month", "day", "range", "decade"]).default("year")
 });
 
 const sourceSchema = z.object({
@@ -63,10 +64,45 @@ export function formatPackValue(item: PackItem, comparisonType: ComparisonType) 
     return Intl.NumberFormat("en-US").format(item.value);
   }
 
+  if (item.value.precision === "range" && item.value.end_year !== undefined) {
+    return `${formatYear(item.value.year)}-${formatYear(item.value.end_year)}`;
+  }
+
+  if (item.value.precision === "decade") {
+    return `${formatYear(item.value.year)}s`;
+  }
+
   const month = item.value.month ? `${String(item.value.month).padStart(2, "0")}` : "01";
   const day = item.value.day ? `${String(item.value.day).padStart(2, "0")}` : "01";
 
-  return `${item.value.year}-${month}-${day}`;
+  return `${formatYear(item.value.year)}-${month}-${day}`;
+}
+
+export function getComparableTimestamp(item: PackItem) {
+  return normalizeComparableValue(item.value, "chronology");
+}
+
+export function getItemVisualSeed(item: PackItem) {
+  const source = `${item.id}:${item.chapter ?? ""}:${item.title}`;
+  let hash = 0;
+
+  for (let index = 0; index < source.length; index += 1) {
+    hash = (hash * 31 + source.charCodeAt(index)) >>> 0;
+  }
+
+  return hash;
+}
+
+export function formatYear(year: number) {
+  if (year < 0) {
+    return `${Math.abs(year)} BCE`;
+  }
+
+  if (year > 0 && year < 1000) {
+    return `AD ${year}`;
+  }
+
+  return `${year}`;
 }
 
 function normalizeComparableValue(

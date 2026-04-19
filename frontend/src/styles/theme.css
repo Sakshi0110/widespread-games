@@ -379,6 +379,13 @@ a.button {
   padding: 0 12px;
 }
 
+.play-subtitle {
+  margin: 12px 0 0;
+  max-width: 54ch;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
 .arena {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 220px minmax(0, 1fr);
@@ -404,10 +411,42 @@ a.button {
   background: var(--surface-strong);
 }
 
-.comparison-image {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.comparison-poster {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-5);
+  padding: clamp(24px, 4vw, 40px);
+}
+
+.comparison-poster-label,
+.comparison-poster-meta {
+  max-width: 28ch;
+}
+
+.comparison-poster-label {
+  display: inline-flex;
+  width: fit-content;
+  padding: 10px 14px;
+  border: 1px solid rgba(33, 29, 25, 0.14);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.55);
+  color: rgba(33, 29, 25, 0.78);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.comparison-poster-title {
+  max-width: 12ch;
+  font-size: clamp(2.2rem, 4vw, 4.2rem);
+  line-height: 0.95;
+}
+
+.comparison-poster-meta {
+  color: rgba(33, 29, 25, 0.72);
+  line-height: 1.6;
 }
 
 .comparison-copy {

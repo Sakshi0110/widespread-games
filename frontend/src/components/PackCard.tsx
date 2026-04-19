@@ -25,6 +25,14 @@ export function PackCard({ pack, compact = false }: PackCardProps) {
             <dt>Compare</dt>
             <dd>{pack.value_label}</dd>
           </div>
+          <div>
+            <dt>Source</dt>
+            <dd>{pack.source?.publisher ?? "Curated"}</dd>
+          </div>
+          <div>
+            <dt>Class</dt>
+            <dd>{pack.source?.class ?? "General"}</dd>
+          </div>
         </dl>
         <div className="pack-card-actions">
           <Link to={`/packs/${pack.pack_id}/play`} className="text-link">

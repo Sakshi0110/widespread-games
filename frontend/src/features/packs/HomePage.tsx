@@ -7,6 +7,7 @@ const packs = getPacks();
 
 export function HomePage() {
   const featured = packs.slice(0, 3);
+  const primaryPack = featured[0];
 
   return (
     <main>
@@ -35,9 +36,14 @@ export function HomePage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.16 }}
           >
-            <Link to="/packs" className="button button-primary">
-              Browse packs
-            </Link>
+            {primaryPack ? (
+              <Link
+                to={`/packs/${primaryPack.pack_id}/play`}
+                className="button button-primary"
+              >
+                Start {primaryPack.title}
+              </Link>
+            ) : null}
             <Link to="/profile" className="button button-secondary">
               View profile
             </Link>
@@ -46,12 +52,12 @@ export function HomePage() {
         <div className="hero-stage" aria-hidden="true">
           <div className="stage-card stage-card-left">
             <span>Reference</span>
-            <strong>Bastille stormed</strong>
+            <strong>Storming of the Bastille</strong>
           </div>
           <div className="stage-center">vs</div>
           <div className="stage-card stage-card-right">
             <span>Challenger</span>
-            <strong>Reign of Terror begins</strong>
+            <strong>Gutenberg develops the press</strong>
           </div>
         </div>
       </section>

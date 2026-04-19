@@ -98,6 +98,10 @@ export function PlayPage() {
         <div>
           <p className="eyebrow">{pack.title}</p>
           <h1>{headline}</h1>
+          <p className="play-subtitle">
+            Choose {pack.higher_label.toLowerCase()} or {pack.lower_label.toLowerCase()}.
+            The challenger value stays hidden until you lock in a guess.
+          </p>
         </div>
         <Link to={`/packs/${pack.pack_id}/leaderboard`} className="text-link">
           Leaderboard

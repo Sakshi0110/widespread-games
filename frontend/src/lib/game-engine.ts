@@ -75,7 +75,17 @@ function pickNextChallenger(
   referenceId: string,
   recentPairKeys: string[]
 ) {
-  const candidates = pack.items.filter((item) => item.id !== referenceId);
+  const reference = pack.items.find((item) => item.id === referenceId);
+
+  if (!reference) {
+    throw new Error(`Reference item ${referenceId} not found in pack ${pack.pack_id}`);
+  }
+
+  const candidates = pack.items.filter(
+    (item) =>
+      item.id !== referenceId &&
+      comparePackItems(reference, item, pack.comparison_type) !== 0
+  );
   const safeCandidates = candidates.filter((candidate) => {
     const nextPairKey = pairKey(referenceId, candidate.id);
     const reversePairKey = pairKey(candidate.id, referenceId);
@@ -87,6 +97,10 @@ function pickNextChallenger(
 }
 
 function randomItem(items: PackItem[]) {
+  if (items.length === 0) {
+    throw new Error("Cannot select a random item from an empty collection");
+  }
+
   return items[Math.floor(Math.random() * items.length)];
 }
 
