@@ -1,0 +1,1731 @@
+{
+  "pack_id": "ncert_history",
+  "title": "NCERT History: Historical Events",
+  "subtitle": "Major dated events curated from NCERT Class 9 and Class 10 History",
+  "comparison_type": "chronology",
+  "higher_label": "Later",
+  "lower_label": "Earlier",
+  "value_label": "Date",
+  "source": {
+    "textbook": "India and the Contemporary World - II",
+    "publisher": "NCERT",
+    "class": "X",
+    "folder": "sources/ncert_history_10",
+    "notes": [
+      "This pack is curated from the dated events and milestones explicitly mentioned in the NCERT Class 9 and Class 10 history PDFs in this repository.",
+      "Broad references that were too vague for fair gameplay, such as unnamed centuries or undated developments, were excluded.",
+      "Some items only have year precision because the textbook does not provide a full day or month."
+    ]
+  },
+  "items": [
+    {
+      "id": "indus_west_asia_trade_3000_bce",
+      "title": "Active coastal trade linked the Indus Valley with West Asia",
+      "date_display": "3000 BCE",
+      "value": {
+        "year": -3000,
+        "precision": "year"
+      },
+      "chapter": "The Making of a Global World",
+      "source_pdf": "jess303.pdf",
+      "image_search_term": "Indus Valley trade West Asia ancient trade route"
+    },
+    {
+      "id": "china_hand_printing_594",
+      "title": "Books in China began to be printed by rubbing paper against inked woodblocks",
+      "date_display": "AD 594",
+      "value": {
+        "year": 594,
+        "precision": "year"
+      },
+      "chapter": "Print Culture and the Modern World",
+      "source_pdf": "jess305.pdf",
+      "image_search_term": "ancient Chinese woodblock printing"
+    },
+    {
+      "id": "printing_introduced_japan_768_770",
+      "title": "Buddhist missionaries introduced hand-printing technology into Japan",
+      "date_display": "AD 768-770",
+      "value": {
+        "year": 768,
+        "precision": "range",
+        "end_year": 770
+      },
+      "chapter": "Print Culture and the Modern World",
+      "source_pdf": "jess305.pdf",
+      "image_search_term": "early printing in Japan Buddhist missionaries"
+    },
+    {
+      "id": "diamond_sutra_868",
+      "title": "The Buddhist Diamond Sutra was printed",
+      "date_display": "AD 868",
+      "value": {
+        "year": 868,
+        "precision": "year"
+      },
+      "chapter": "Print Culture and the Modern World",
+      "source_pdf": "jess305.pdf",
+      "image_search_term": "Diamond Sutra 868 woodblock print"
+    },
+    {
+      "id": "marco_polo_returns_1295",
+      "title": "Marco Polo returned to Italy from China and brought knowledge of woodblock printing",
+      "date_display": "1295",
+      "value": {
+        "year": 1295,
+        "precision": "year"
+      },
+      "chapter": "Print Culture and the Modern World",
+      "source_pdf": "jess305.pdf",
+      "image_search_term": "Marco Polo returns to Italy 1295"
+    },
+    {
+      "id": "gutenberg_press_1430s",
+      "title": "Johann Gutenberg developed the first-known printing press at Strasbourg",
+      "date_display": "1430s",
+      "value": {
+        "year": 1430,
+        "precision": "decade"
+      },
+      "chapter": "Print Culture and the Modern World",
+      "source_pdf": "jess305.pdf",
+      "image_search_term": "Johann Gutenberg printing press Strasbourg"
+    },
+    {
+      "id": "gutenberg_system_perfected_1448",
+      "title": "Gutenberg perfected his printing system",
+      "date_display": "1448",
+      "value": {
+        "year": 1448,
+        "precision": "year"
+      },
+      "chapter": "Print Culture and the Modern World",
+      "source_pdf": "jess305.pdf",
+      "image_search_term": "Gutenberg Bible printing 1448"
+    },
+    {
+      "id": "martin_luther_theses_1517",
+      "title": "Martin Luther wrote the Ninety-Five Theses",
+      "date_display": "1517",
+      "value": {
+        "year": 1517,
+        "precision": "year"
+      },
+      "chapter": "Print Culture and the Modern World",
+      "source_pdf": "jess305.pdf",
+      "image_search_term": "Martin Luther Ninety Five Theses 1517"
+    },
+    {
+      "id": "index_prohibited_books_1558",
+      "title": "The Roman Catholic Church began maintaining an Index of Prohibited Books",
+      "date_display": "1558",
+      "value": {
+        "year": 1558,
+        "precision": "year"
+      },
+      "chapter": "Print Culture and the Modern World",
+      "source_pdf": "jess305.pdf",
+      "image_search_term": "Index of Prohibited Books 1558"
+    },
+    {
+      "id": "first_tamil_book_cochin_1579",
+      "title": "Catholic priests printed the first Tamil book at Cochin",
+      "date_display": "1579",
+      "value": {
+        "year": 1579,
+        "precision": "year"
+      },
+      "chapter": "Print Culture and the Modern World",
+      "source_pdf": "jess305.pdf",
+      "image_search_term": "first Tamil printed book Cochin 1579"
+    },
+    {
+      "id": "first_malayalam_book_1713",
+      "title": "The first Malayalam book was printed",
+      "date_display": "1713",
+      "value": {
+        "year": 1713,
+        "precision": "year"
+      },
+      "chapter": "Print Culture and the Modern World",
+      "source_pdf": "jess305.pdf",
+      "image_search_term": "first Malayalam printed book 1713"
+    },
+    {
+      "id": "louis_xvi_becomes_king_1774",
+      "title": "Louis XVI became king of France",
+      "date_display": "1774",
+      "value": {
+        "year": 1774,
+        "precision": "year"
+      },
+      "chapter": "The French Revolution",
+      "source_pdf": "iess301.pdf",
+      "image_search_term": "Louis XVI becomes king 1774"
+    },
+    {
+      "id": "bengal_gazette_hickey_1780",
+      "title": "James Augustus Hickey began editing the Bengal Gazette",
+      "date_display": "1780",
+      "value": {
+        "year": 1780,
+        "precision": "year"
+      },
+      "chapter": "Print Culture and the Modern World",
+      "source_pdf": "jess305.pdf",
+      "image_search_term": "James Augustus Hickey Bengal Gazette 1780"
+    },
+    {
+      "id": "watt_patents_steam_engine_1781",
+      "title": "James Watt patented his improved steam engine",
+      "date_display": "1781",
+      "value": {
+        "year": 1781,
+        "precision": "year"
+      },
+      "chapter": "The Age of Industrialisation",
+      "source_pdf": "jess304.pdf",
+      "image_search_term": "James Watt steam engine patent 1781"
+    },
+    {
+      "id": "french_revolution_1789",
+      "title": "The French Revolution began",
+      "date_display": "1789",
+      "value": {
+        "year": 1789,
+        "precision": "year"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "French Revolution 1789 Bastille"
+    },
+    {
+      "id": "bastille_stormed_1789_07_14",
+      "title": "The Bastille was stormed in Paris",
+      "date_display": "14 July 1789",
+      "value": {
+        "year": 1789,
+        "month": 7,
+        "day": 14,
+        "precision": "day"
+      },
+      "chapter": "The French Revolution",
+      "source_pdf": "iess301.pdf",
+      "image_search_term": "storming of the Bastille 14 July 1789"
+    },
+    {
+      "id": "french_constitution_1791",
+      "title": "A constitution was framed to limit the powers of the king in France",
+      "date_display": "1791",
+      "value": {
+        "year": 1791,
+        "precision": "year"
+      },
+      "chapter": "The French Revolution",
+      "source_pdf": "iess301.pdf",
+      "image_search_term": "French Constitution of 1791"
+    },
+    {
+      "id": "france_declares_war_1792_04",
+      "title": "The French National Assembly declared war on Austria and Prussia",
+      "date_display": "April 1792",
+      "value": {
+        "year": 1792,
+        "month": 4,
+        "precision": "month"
+      },
+      "chapter": "The French Revolution",
+      "source_pdf": "iess301.pdf",
+      "image_search_term": "France declares war Austria Prussia April 1792"
+    },
+    {
+      "id": "french_republic_declared_1792_09_21",
+      "title": "The Convention abolished the monarchy and declared France a republic",
+      "date_display": "21 September 1792",
+      "value": {
+        "year": 1792,
+        "month": 9,
+        "day": 21,
+        "precision": "day"
+      },
+      "chapter": "The French Revolution",
+      "source_pdf": "iess301.pdf",
+      "image_search_term": "France declared a republic 21 September 1792"
+    },
+    {
+      "id": "reign_of_terror_1793_1794",
+      "title": "The Reign of Terror transformed revolutionary France under Jacobin rule",
+      "date_display": "1793-1794",
+      "value": {
+        "year": 1793,
+        "precision": "range",
+        "end_year": 1794
+      },
+      "chapter": "The French Revolution",
+      "source_pdf": "iess301.pdf",
+      "image_search_term": "Reign of Terror 1793 1794"
+    },
+    {
+      "id": "louis_xvi_executed_1793_01_21",
+      "title": "Louis XVI was executed for treason",
+      "date_display": "21 January 1793",
+      "value": {
+        "year": 1793,
+        "month": 1,
+        "day": 21,
+        "precision": "day"
+      },
+      "chapter": "The French Revolution",
+      "source_pdf": "iess301.pdf",
+      "image_search_term": "execution of Louis XVI 21 January 1793"
+    },
+    {
+      "id": "french_slavery_abolished_1794",
+      "title": "The French Convention abolished slavery in the overseas possessions",
+      "date_display": "1794",
+      "value": {
+        "year": 1794,
+        "precision": "year"
+      },
+      "chapter": "The French Revolution",
+      "source_pdf": "iess301.pdf",
+      "image_search_term": "French slavery abolished 1794"
+    },
+    {
+      "id": "robespierre_executed_1794_07",
+      "title": "Robespierre was arrested and executed",
+      "date_display": "July 1794",
+      "value": {
+        "year": 1794,
+        "month": 7,
+        "precision": "month"
+      },
+      "chapter": "The French Revolution",
+      "source_pdf": "iess301.pdf",
+      "image_search_term": "Robespierre execution July 1794"
+    },
+    {
+      "id": "napoleon_invades_italy_1797",
+      "title": "Napoleon invaded Italy and the Napoleonic Wars began",
+      "date_display": "1797",
+      "value": {
+        "year": 1797,
+        "precision": "year"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "Napoleon invades Italy 1797"
+    },
+    {
+      "id": "napoleonic_code_1804",
+      "title": "The Civil Code, or Napoleonic Code, was introduced",
+      "date_display": "1804",
+      "value": {
+        "year": 1804,
+        "precision": "year"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "Napoleonic Code 1804"
+    },
+    {
+      "id": "grimm_collection_1812",
+      "title": "The Grimm Brothers published their folk-tale collection",
+      "date_display": "1812",
+      "value": {
+        "year": 1812,
+        "precision": "year"
+      },
+      "chapter": "Print Culture and the Modern World",
+      "source_pdf": "jess305.pdf",
+      "image_search_term": "Grimm Brothers 1812 first edition"
+    },
+    {
+      "id": "fall_of_napoleon_1814_1815",
+      "title": "Napoleon fell and the Vienna Peace Settlement followed",
+      "date_display": "1814-1815",
+      "value": {
+        "year": 1814,
+        "precision": "range",
+        "end_year": 1815
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "Fall of Napoleon Congress of Vienna"
+    },
+    {
+      "id": "treaty_of_vienna_1815",
+      "title": "The Treaty of Vienna redrew the map of Europe",
+      "date_display": "1815",
+      "value": {
+        "year": 1815,
+        "precision": "year"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "Congress of Vienna 1815"
+    },
+    {
+      "id": "greek_struggle_begins_1821",
+      "title": "The Greek struggle for independence began",
+      "date_display": "1821",
+      "value": {
+        "year": 1821,
+        "precision": "year"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "Greek War of Independence 1821"
+    },
+    {
+      "id": "lord_byron_dies_1824",
+      "title": "Lord Byron died while supporting the Greek war of independence",
+      "date_display": "1824",
+      "value": {
+        "year": 1824,
+        "precision": "year"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "Lord Byron 1824 Greece"
+    },
+    {
+      "id": "july_revolution_france_1830",
+      "title": "The July Revolution overthrew the Bourbon kings in France",
+      "date_display": "July 1830",
+      "value": {
+        "year": 1830,
+        "month": 7,
+        "precision": "month"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "July Revolution France 1830"
+    },
+    {
+      "id": "mazzini_exile_1831",
+      "title": "Giuseppe Mazzini was sent into exile after attempting a revolution in Liguria",
+      "date_display": "1831",
+      "value": {
+        "year": 1831,
+        "precision": "year"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "Giuseppe Mazzini exile 1831"
+    },
+    {
+      "id": "polish_rebellion_1831",
+      "title": "An armed rebellion broke out in Poland against Russian rule",
+      "date_display": "1831",
+      "value": {
+        "year": 1831,
+        "precision": "year"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "Polish uprising 1831"
+    },
+    {
+      "id": "greece_recognised_1832",
+      "title": "The Treaty of Constantinople recognised Greece as an independent nation",
+      "date_display": "1832",
+      "value": {
+        "year": 1832,
+        "precision": "year"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "Treaty of Constantinople 1832 Greece"
+    },
+    {
+      "id": "revolutions_of_1848",
+      "title": "Revolutions swept Europe as liberals, workers, artisans, and peasants challenged old regimes",
+      "date_display": "1848",
+      "value": {
+        "year": 1848,
+        "precision": "year"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "Revolutions of 1848 Europe"
+    },
+    {
+      "id": "frankfurt_parliament_1848_05_18",
+      "title": "The Frankfurt Parliament convened with elected representatives",
+      "date_display": "18 May 1848",
+      "value": {
+        "year": 1848,
+        "month": 5,
+        "day": 18,
+        "precision": "day"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "Frankfurt Parliament 18 May 1848"
+    },
+    {
+      "id": "bombay_cotton_mill_1854",
+      "title": "The first cotton mill in Bombay was established",
+      "date_display": "1854",
+      "value": {
+        "year": 1854,
+        "precision": "year"
+      },
+      "chapter": "The Age of Industrialisation",
+      "source_pdf": "jess304.pdf",
+      "image_search_term": "first Bombay cotton mill 1854"
+    },
+    {
+      "id": "bengal_first_jute_mill_1855",
+      "title": "The first jute mill in Bengal was set up",
+      "date_display": "1855",
+      "value": {
+        "year": 1855,
+        "precision": "year"
+      },
+      "chapter": "The Age of Industrialisation",
+      "source_pdf": "jess304.pdf",
+      "image_search_term": "first jute mill Bengal 1855"
+    },
+    {
+      "id": "revolt_1857_press_policy",
+      "title": "The Revolt of 1857 changed British attitudes toward freedom of the press",
+      "date_display": "1857",
+      "value": {
+        "year": 1857,
+        "precision": "year"
+      },
+      "chapter": "Print Culture and the Modern World",
+      "source_pdf": "jess305.pdf",
+      "image_search_term": "Indian Revolt 1857 press"
+    },
+    {
+      "id": "sardinia_defeats_austria_1859",
+      "title": "Sardinia-Piedmont defeated Austrian forces in the struggle to unify Italy",
+      "date_display": "1859",
+      "value": {
+        "year": 1859,
+        "precision": "year"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "Sardinia Piedmont Austria 1859 Italian unification"
+    },
+    {
+      "id": "garibaldi_expedition_1860",
+      "title": "Giuseppe Garibaldi marched into South Italy in the Expedition of the Thousand",
+      "date_display": "1860",
+      "value": {
+        "year": 1860,
+        "precision": "year"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "Garibaldi Expedition of the Thousand 1860"
+    },
+    {
+      "id": "victor_emmanuel_united_italy_1861",
+      "title": "Victor Emmanuel II was proclaimed king of united Italy",
+      "date_display": "1861",
+      "value": {
+        "year": 1861,
+        "precision": "year"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "Victor Emmanuel II king of Italy 1861"
+    },
+    {
+      "id": "bombay_mills_expand_1862",
+      "title": "Four Bombay cotton mills were in operation",
+      "date_display": "1862",
+      "value": {
+        "year": 1862,
+        "precision": "year"
+      },
+      "chapter": "The Age of Industrialisation",
+      "source_pdf": "jess304.pdf",
+      "image_search_term": "Bombay cotton mills 1862"
+    },
+    {
+      "id": "indian_forest_service_1864",
+      "title": "The Indian Forest Service was established",
+      "date_display": "1864",
+      "value": {
+        "year": 1864,
+        "precision": "year"
+      },
+      "chapter": "Forest Society and Colonialism",
+      "source_pdf": "iess304.pdf",
+      "image_search_term": "Indian Forest Service established 1864"
+    },
+    {
+      "id": "indian_forest_act_1865",
+      "title": "The Indian Forest Act was enacted",
+      "date_display": "1865",
+      "value": {
+        "year": 1865,
+        "precision": "year"
+      },
+      "chapter": "Forest Society and Colonialism",
+      "source_pdf": "iess304.pdf",
+      "image_search_term": "Indian Forest Act 1865"
+    },
+    {
+      "id": "deoband_seminary_1867",
+      "title": "The Deoband Seminary was founded",
+      "date_display": "1867",
+      "value": {
+        "year": 1867,
+        "precision": "year"
+      },
+      "chapter": "Print Culture and the Modern World",
+      "source_pdf": "jess305.pdf",
+      "image_search_term": "Deoband Seminary founded 1867"
+    },
+    {
+      "id": "hungarian_autonomy_1867",
+      "title": "The Habsburg rulers granted more autonomy to the Hungarians",
+      "date_display": "1867",
+      "value": {
+        "year": 1867,
+        "precision": "year"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "Austro Hungarian Compromise 1867"
+    },
+    {
+      "id": "criminal_tribes_act_1871",
+      "title": "The Criminal Tribes Act classified many nomadic communities as criminal",
+      "date_display": "1871",
+      "value": {
+        "year": 1871,
+        "precision": "year"
+      },
+      "chapter": "Pastoralists in the Modern World",
+      "source_pdf": "iess305.pdf",
+      "image_search_term": "Criminal Tribes Act 1871 India"
+    },
+    {
+      "id": "gulamgiri_published_1871",
+      "title": "Jyotiba Phule published Gulamgiri",
+      "date_display": "1871",
+      "value": {
+        "year": 1871,
+        "precision": "year"
+      },
+      "chapter": "Print Culture and the Modern World",
+      "source_pdf": "jess305.pdf",
+      "image_search_term": "Jyotiba Phule Gulamgiri 1871"
+    },
+    {
+      "id": "german_empire_proclaimed_1871_01_18",
+      "title": "The German Empire was proclaimed at Versailles",
+      "date_display": "18 January 1871",
+      "value": {
+        "year": 1871,
+        "month": 1,
+        "day": 18,
+        "precision": "day"
+      },
+      "chapter": "The Rise of Nationalism in Europe",
+      "source_pdf": "jess301.pdf",
+      "image_search_term": "German Empire proclaimed Versailles 18 January 1871"
+    },
+    {
+      "id": "madras_spinning_weaving_mill_1874",
+      "title": "The first spinning and weaving mill in Madras began production",
+      "date_display": "1874",
+      "value": {
+        "year": 1874,
+        "precision": "year"
+      },
+      "chapter": "The Age of Industrialisation",
+      "source_pdf": "jess304.pdf",
+      "image_search_term": "first spinning weaving mill Madras 1874"
+    },
+    {
+      "id": "forest_act_amended_1878",
+      "title": "The Forest Act amendment created reserved, protected, and village forests",
+      "date_display": "1878",
+      "value": {
+        "year": 1878,
+        "precision": "year"
+      },
+      "chapter": "Forest Society and Colonialism",
+      "source_pdf": "iess304.pdf",
+      "image_search_term": "Indian Forest Act amendment 1878"
+    },
+    {
+      "id": "vernacular_press_act_1878",
+      "title": "The Vernacular Press Act was passed",
+      "date_display": "1878",
+      "value": {
+        "year": 1878,
+        "precision": "year"
+      },
+      "chapter": "Print Culture and the Modern World",
+      "source_pdf": "jess305.pdf",
+      "image_search_term": "Vernacular Press Act 1878 India"
+    },
+    {
+      "id": "maasailand_divided_1885",
+      "title": "Maasailand was split by an international boundary between British and German territories",
+      "date_display": "1885",
+      "value": {
+        "year": 1885,
+        "precision": "year"
+      },
+      "chapter": "Pastoralists in the Modern World",
+      "source_pdf": "iess305.pdf",
+      "image_search_term": "Maasailand divided 1885"
+    },
+    {
+      "id": "rinderpest_africa_1890s",
+      "title": "Rinderpest devastated livelihoods and the economy in Africa",
+      "date_display": "1890s",
+      "value": {
+        "year": 1890,
+        "precision": "decade"
+      },
+      "chapter": "The Making of a Global World",
+      "source_pdf": "jess303.pdf",
+      "image_search_term": "Rinderpest Africa 1890s"
+    },
+    {
+      "id": "rsdwp_formed_1898",
+      "title": "The Russian Social Democratic Workers Party was founded",
+      "date_display": "1898",
+      "value": {
+        "year": 1898,
+        "precision": "year"
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "Russian Social Democratic Workers Party founded 1898"
+    },
+    {
+      "id": "bloody_sunday_1905",
+      "title": "Bloody Sunday triggered the 1905 Revolution in Russia",
+      "date_display": "1905",
+      "value": {
+        "year": 1905,
+        "precision": "year"
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "Bloody Sunday 1905 Russia"
+    },
+    {
+      "id": "duma_created_1905",
+      "title": "The Tsar allowed the creation of an elected Duma",
+      "date_display": "1905",
+      "value": {
+        "year": 1905,
+        "precision": "year"
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "Duma created 1905 Russia"
+    },
+    {
+      "id": "forest_act_bastar_proposal_1905",
+      "title": "Plans to reserve two-thirds of Bastar's forests alarmed local communities",
+      "date_display": "1905",
+      "value": {
+        "year": 1905,
+        "precision": "year"
+      },
+      "chapter": "Forest Society and Colonialism",
+      "source_pdf": "iess304.pdf",
+      "image_search_term": "Bastar forest reservation proposal 1905"
+    },
+    {
+      "id": "imperial_forest_research_institute_1906",
+      "title": "The Imperial Forest Research Institute was established at Dehradun",
+      "date_display": "1906",
+      "value": {
+        "year": 1906,
+        "precision": "year"
+      },
+      "chapter": "Forest Society and Colonialism",
+      "source_pdf": "iess304.pdf",
+      "image_search_term": "Imperial Forest Research Institute Dehradun 1906"
+    },
+    {
+      "id": "bastar_rebellion_1910",
+      "title": "The Bastar rebellion challenged colonial forest policies",
+      "date_display": "1910",
+      "value": {
+        "year": 1910,
+        "precision": "year"
+      },
+      "chapter": "Forest Society and Colonialism",
+      "source_pdf": "iess304.pdf",
+      "image_search_term": "Bastar rebellion 1910"
+    },
+    {
+      "id": "tata_steel_jamshedpur_1912",
+      "title": "J.N. Tata set up the first iron and steel works in India at Jamshedpur",
+      "date_display": "1912",
+      "value": {
+        "year": 1912,
+        "precision": "year"
+      },
+      "chapter": "The Age of Industrialisation",
+      "source_pdf": "jess304.pdf",
+      "image_search_term": "J.N. Tata steel works Jamshedpur 1912"
+    },
+    {
+      "id": "gandhi_workers_march_south_africa_1913_11_06",
+      "title": "Indian workers marched through Volksrust under Gandhi's leadership in South Africa",
+      "date_display": "6 November 1913",
+      "value": {
+        "year": 1913,
+        "month": 11,
+        "day": 6,
+        "precision": "day"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Gandhi workers march Volksrust 6 November 1913"
+    },
+    {
+      "id": "first_world_war_1914_1918",
+      "title": "The First World War reshaped the global economy and politics",
+      "date_display": "1914-1918",
+      "value": {
+        "year": 1914,
+        "precision": "range",
+        "end_year": 1918
+      },
+      "chapter": "The Making of a Global World",
+      "source_pdf": "jess303.pdf",
+      "image_search_term": "First World War 1914 1918"
+    },
+    {
+      "id": "gandhi_returns_india_1915_01",
+      "title": "Mahatma Gandhi returned to India from South Africa",
+      "date_display": "January 1915",
+      "value": {
+        "year": 1915,
+        "month": 1,
+        "precision": "month"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Gandhi returns to India January 1915"
+    },
+    {
+      "id": "champaran_satyagraha_1917",
+      "title": "Gandhi travelled to Champaran to support peasants against the plantation system",
+      "date_display": "1917",
+      "value": {
+        "year": 1917,
+        "precision": "year"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Champaran Satyagraha 1917"
+    },
+    {
+      "id": "first_indian_jute_mill_calcutta_1917",
+      "title": "Seth Hukumchand set up the first Indian jute mill in Calcutta",
+      "date_display": "1917",
+      "value": {
+        "year": 1917,
+        "precision": "year"
+      },
+      "chapter": "The Age of Industrialisation",
+      "source_pdf": "jess304.pdf",
+      "image_search_term": "first Indian jute mill Calcutta 1917 Hukumchand"
+    },
+    {
+      "id": "tsar_abdicates_1917_03_02",
+      "title": "Tsar Nicholas II abdicated during the February Revolution",
+      "date_display": "2 March 1917",
+      "value": {
+        "year": 1917,
+        "month": 3,
+        "day": 2,
+        "precision": "day"
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "Tsar abdicates 2 March 1917"
+    },
+    {
+      "id": "lenin_returns_russia_1917_04",
+      "title": "Lenin returned to Russia from exile",
+      "date_display": "April 1917",
+      "value": {
+        "year": 1917,
+        "month": 4,
+        "precision": "month"
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "Lenin returns April 1917"
+    },
+    {
+      "id": "july_days_1917_07_17",
+      "title": "The July Days demonstration in Petrograd was fired upon by the army",
+      "date_display": "17 July 1917",
+      "value": {
+        "year": 1917,
+        "month": 7,
+        "day": 17,
+        "precision": "day"
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "July Days 17 July 1917 Petrograd"
+    },
+    {
+      "id": "lenin_seizure_approved_1917_10_16",
+      "title": "Lenin persuaded the Petrograd Soviet to support a socialist seizure of power",
+      "date_display": "16 October 1917",
+      "value": {
+        "year": 1917,
+        "month": 10,
+        "day": 16,
+        "precision": "day"
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "Lenin seizure of power 16 October 1917"
+    },
+    {
+      "id": "bolshevik_uprising_1917_10_24",
+      "title": "The Bolshevik uprising began in Petrograd",
+      "date_display": "24 October 1917",
+      "value": {
+        "year": 1917,
+        "month": 10,
+        "day": 24,
+        "precision": "day"
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "Bolshevik uprising 24 October 1917 Petrograd"
+    },
+    {
+      "id": "banks_industry_nationalised_1917_11",
+      "title": "Most banks and industry were nationalised by the Bolsheviks",
+      "date_display": "November 1917",
+      "value": {
+        "year": 1917,
+        "month": 11,
+        "precision": "month"
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "nationalisation of banks and industry November 1917 Russia"
+    },
+    {
+      "id": "ahmedabad_satyagraha_1918",
+      "title": "Gandhi organised a satyagraha among Ahmedabad cotton mill workers",
+      "date_display": "1918",
+      "value": {
+        "year": 1918,
+        "precision": "year"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Ahmedabad mill workers satyagraha 1918"
+    },
+    {
+      "id": "kheda_satyagraha_1918",
+      "title": "Gandhi organised the Kheda satyagraha for peasants facing crop failure",
+      "date_display": "1918",
+      "value": {
+        "year": 1918,
+        "precision": "year"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Kheda satyagraha 1918"
+    },
+    {
+      "id": "russian_civil_war_1918_1920",
+      "title": "The Russian Civil War followed the Bolshevik Revolution",
+      "date_display": "1918-1920",
+      "value": {
+        "year": 1918,
+        "precision": "range",
+        "end_year": 1920
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "Russian Civil War 1918 1920"
+    },
+    {
+      "id": "constituent_assembly_dismissed_1918_01",
+      "title": "Lenin dismissed the Constituent Assembly",
+      "date_display": "January 1918",
+      "value": {
+        "year": 1918,
+        "month": 1,
+        "precision": "month"
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "Constituent Assembly dismissed January 1918 Russia"
+    },
+    {
+      "id": "russia_switches_calendar_1918_02_01",
+      "title": "Russia switched from the Julian to the Gregorian calendar",
+      "date_display": "1 February 1918",
+      "value": {
+        "year": 1918,
+        "month": 2,
+        "day": 1,
+        "precision": "day"
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "Russia Gregorian calendar 1 February 1918"
+    },
+    {
+      "id": "treaty_brest_litovsk_1918_03",
+      "title": "The Bolsheviks made peace with Germany at Brest-Litovsk",
+      "date_display": "March 1918",
+      "value": {
+        "year": 1918,
+        "month": 3,
+        "precision": "month"
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "Treaty of Brest Litovsk March 1918"
+    },
+    {
+      "id": "germany_capitulates_1918_11_09",
+      "title": "Germany capitulated, ending fighting in the First World War for the country",
+      "date_display": "9 November 1918",
+      "value": {
+        "year": 1918,
+        "month": 11,
+        "day": 9,
+        "precision": "day"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "Germany capitulates 9 November 1918"
+    },
+    {
+      "id": "weimar_republic_proclaimed_1918_11_09",
+      "title": "The Weimar Republic was proclaimed",
+      "date_display": "9 November 1918",
+      "value": {
+        "year": 1918,
+        "month": 11,
+        "day": 9,
+        "precision": "day"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "Weimar Republic proclaimed 9 November 1918"
+    },
+    {
+      "id": "comintern_formed_1919",
+      "title": "The Comintern was formed",
+      "date_display": "1919",
+      "value": {
+        "year": 1919,
+        "precision": "year"
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "Comintern formed 1919"
+    },
+    {
+      "id": "hitler_joins_party_1919",
+      "title": "Hitler joined the German Workers Party",
+      "date_display": "1919",
+      "value": {
+        "year": 1919,
+        "precision": "year"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "Hitler joins German Workers Party 1919"
+    },
+    {
+      "id": "rowlatt_act_1919",
+      "title": "The Rowlatt Act gave the colonial government sweeping powers of repression",
+      "date_display": "1919",
+      "value": {
+        "year": 1919,
+        "precision": "year"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Rowlatt Act 1919"
+    },
+    {
+      "id": "tanganyika_british_control_1919",
+      "title": "Tanganyika came under British control after the First World War",
+      "date_display": "1919",
+      "value": {
+        "year": 1919,
+        "precision": "year"
+      },
+      "chapter": "Pastoralists in the Modern World",
+      "source_pdf": "iess305.pdf",
+      "image_search_term": "Tanganyika under British control 1919"
+    },
+    {
+      "id": "khilafat_committee_1919_03",
+      "title": "The Khilafat Committee was formed in Bombay",
+      "date_display": "March 1919",
+      "value": {
+        "year": 1919,
+        "month": 3,
+        "precision": "month"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Khilafat Committee Bombay March 1919"
+    },
+    {
+      "id": "jallianwala_bagh_1919_04",
+      "title": "The Jallianwala Bagh massacre took place at Amritsar",
+      "date_display": "April 1919",
+      "value": {
+        "year": 1919,
+        "month": 4,
+        "precision": "month"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Jallianwala Bagh massacre April 1919"
+    },
+    {
+      "id": "rowlatt_hartal_1919_04_06",
+      "title": "A nationwide hartal was observed against the Rowlatt Act",
+      "date_display": "6 April 1919",
+      "value": {
+        "year": 1919,
+        "month": 4,
+        "day": 6,
+        "precision": "day"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "6 April 1919 hartal Rowlatt Act"
+    },
+    {
+      "id": "treaty_of_versailles_1919_06_28",
+      "title": "The Treaty of Versailles imposed a harsh settlement on Germany",
+      "date_display": "28 June 1919",
+      "value": {
+        "year": 1919,
+        "month": 6,
+        "day": 28,
+        "precision": "day"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "Treaty of Versailles 28 June 1919"
+    },
+    {
+      "id": "calcutta_congress_1920_09",
+      "title": "The Calcutta session of Congress endorsed non-cooperation in support of Khilafat and swaraj",
+      "date_display": "September 1920",
+      "value": {
+        "year": 1920,
+        "month": 9,
+        "precision": "month"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Calcutta Congress September 1920 non cooperation"
+    },
+    {
+      "id": "nagpur_congress_1920_12",
+      "title": "The Nagpur Congress session adopted the Non-Cooperation programme",
+      "date_display": "December 1920",
+      "value": {
+        "year": 1920,
+        "month": 12,
+        "precision": "month"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Nagpur Congress December 1920"
+    },
+    {
+      "id": "swaraj_flag_1921",
+      "title": "Gandhi designed the Swaraj flag with the spinning wheel at its centre",
+      "date_display": "1921",
+      "value": {
+        "year": 1921,
+        "precision": "year"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Swaraj flag Gandhi 1921"
+    },
+    {
+      "id": "non_cooperation_launched_1921_01",
+      "title": "The Non-Cooperation and Khilafat movement was launched",
+      "date_display": "January 1921",
+      "value": {
+        "year": 1921,
+        "month": 1,
+        "precision": "month"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Non Cooperation Khilafat movement launched January 1921"
+    },
+    {
+      "id": "rae_bareli_firing_1921_01_06",
+      "title": "Police fired at peasants near Rae Bareli",
+      "date_display": "6 January 1921",
+      "value": {
+        "year": 1921,
+        "month": 1,
+        "day": 6,
+        "precision": "day"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Rae Bareli peasants firing 6 January 1921"
+    },
+    {
+      "id": "chauri_chaura_1922_02",
+      "title": "The Chauri Chaura incident led Gandhi to halt the movement",
+      "date_display": "February 1922",
+      "value": {
+        "year": 1922,
+        "month": 2,
+        "precision": "month"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Chauri Chaura February 1922"
+    },
+    {
+      "id": "ussr_created_1922_12",
+      "title": "The Soviet Union was created from the former Russian empire",
+      "date_display": "December 1922",
+      "value": {
+        "year": 1922,
+        "month": 12,
+        "precision": "month"
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "USSR created December 1922"
+    },
+    {
+      "id": "hitler_putsch_attempt_1923",
+      "title": "Hitler attempted to seize control of Bavaria and march to Berlin",
+      "date_display": "1923",
+      "value": {
+        "year": 1923,
+        "precision": "year"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "Hitler Beer Hall Putsch 1923"
+    },
+    {
+      "id": "us_exports_capital_1923",
+      "title": "The United States resumed exporting capital to the rest of the world",
+      "date_display": "1923",
+      "value": {
+        "year": 1923,
+        "precision": "year"
+      },
+      "chapter": "The Making of a Global World",
+      "source_pdf": "jess303.pdf",
+      "image_search_term": "US resumes exporting capital 1923"
+    },
+    {
+      "id": "alluri_raju_arrested_1924_05",
+      "title": "Alluri Sitarama Raju was arrested, ending a two-year armed tribal struggle",
+      "date_display": "May 1924",
+      "value": {
+        "year": 1924,
+        "month": 5,
+        "precision": "month"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Alluri Sitarama Raju arrested May 1924"
+    },
+    {
+      "id": "forest_act_amended_1927",
+      "title": "The Forest Act was amended again under colonial rule",
+      "date_display": "1927",
+      "value": {
+        "year": 1927,
+        "precision": "year"
+      },
+      "chapter": "Forest Society and Colonialism",
+      "source_pdf": "iess304.pdf",
+      "image_search_term": "Indian Forest Act amendment 1927"
+    },
+    {
+      "id": "bardoli_satyagraha_1928",
+      "title": "Vallabhbhai Patel led the Bardoli peasant movement against higher land revenue",
+      "date_display": "1928",
+      "value": {
+        "year": 1928,
+        "precision": "year"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Bardoli Satyagraha 1928 Vallabhbhai Patel"
+    },
+    {
+      "id": "hsra_founded_1928",
+      "title": "The Hindustan Socialist Republican Army was founded in Delhi",
+      "date_display": "1928",
+      "value": {
+        "year": 1928,
+        "precision": "year"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "HSRA founded 1928 Delhi"
+    },
+    {
+      "id": "simon_commission_1928",
+      "title": "The Simon Commission arrived in India and was met with protests",
+      "date_display": "1928",
+      "value": {
+        "year": 1928,
+        "precision": "year"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Simon Commission arrives India 1928"
+    },
+    {
+      "id": "collectivisation_begins_1929",
+      "title": "Stalin began collectivisation of agriculture in Soviet Russia",
+      "date_display": "1929",
+      "value": {
+        "year": 1929,
+        "precision": "year"
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "collectivisation begins 1929 Soviet Union"
+    },
+    {
+      "id": "companies_collapsed_1929_1932",
+      "title": "About 110,000 companies collapsed during the worst years of the global depression",
+      "date_display": "1929-1932",
+      "value": {
+        "year": 1929,
+        "precision": "range",
+        "end_year": 1932
+      },
+      "chapter": "The Making of a Global World",
+      "source_pdf": "jess303.pdf",
+      "image_search_term": "Great Depression companies collapsed 1929 1932"
+    },
+    {
+      "id": "great_depression_begins_1929",
+      "title": "The Great Depression began",
+      "date_display": "1929",
+      "value": {
+        "year": 1929,
+        "precision": "year"
+      },
+      "chapter": "The Making of a Global World",
+      "source_pdf": "jess303.pdf",
+      "image_search_term": "Great Depression begins 1929"
+    },
+    {
+      "id": "irwin_dominion_offer_1929_10",
+      "title": "Viceroy Irwin offered vague dominion status and proposed a Round Table Conference",
+      "date_display": "October 1929",
+      "value": {
+        "year": 1929,
+        "month": 10,
+        "precision": "month"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Irwin dominion status offer October 1929"
+    },
+    {
+      "id": "lahore_congress_purna_swaraj_1929_12",
+      "title": "The Lahore Congress adopted the demand for Purna Swaraj",
+      "date_display": "December 1929",
+      "value": {
+        "year": 1929,
+        "month": 12,
+        "precision": "month"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Lahore Congress December 1929 Purna Swaraj"
+    },
+    {
+      "id": "depressed_classes_association_1930",
+      "title": "B.R. Ambedkar organised the Depressed Classes Association",
+      "date_display": "1930",
+      "value": {
+        "year": 1930,
+        "precision": "year"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Depressed Classes Association 1930 Ambedkar"
+    },
+    {
+      "id": "iqbal_separate_electorates_1930",
+      "title": "Muhammad Iqbal reiterated the case for separate electorates for Muslims",
+      "date_display": "1930",
+      "value": {
+        "year": 1930,
+        "precision": "year"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Muhammad Iqbal 1930 Muslim League separate electorates"
+    },
+    {
+      "id": "soviet_famine_1930_1933",
+      "title": "Bad harvests and collectivisation contributed to a devastating famine in Soviet history",
+      "date_display": "1930-1933",
+      "value": {
+        "year": 1930,
+        "precision": "range",
+        "end_year": 1933
+      },
+      "chapter": "Socialism in Europe and the Russian Revolution",
+      "source_pdf": "iess302.pdf",
+      "image_search_term": "Soviet famine 1930 1933 collectivisation"
+    },
+    {
+      "id": "independence_day_pledge_1930_01_26",
+      "title": "Independence Day was observed with a pledge for complete freedom",
+      "date_display": "26 January 1930",
+      "value": {
+        "year": 1930,
+        "month": 1,
+        "day": 26,
+        "precision": "day"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Independence Day pledge 26 January 1930 India"
+    },
+    {
+      "id": "gandhi_letter_irwin_1930_01_31",
+      "title": "Gandhi sent Viceroy Irwin a letter listing eleven demands",
+      "date_display": "31 January 1930",
+      "value": {
+        "year": 1930,
+        "month": 1,
+        "day": 31,
+        "precision": "day"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Gandhi letter to Irwin 31 January 1930"
+    },
+    {
+      "id": "dandi_march_1930_03",
+      "title": "Gandhi began the Civil Disobedience Movement by breaking the salt law at Dandi",
+      "date_display": "March 1930",
+      "value": {
+        "year": 1930,
+        "month": 3,
+        "precision": "month"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Dandi March March 1930"
+    },
+    {
+      "id": "gandhi_irwin_pact_1931_03_05",
+      "title": "The Gandhi-Irwin Pact was signed",
+      "date_display": "5 March 1931",
+      "value": {
+        "year": 1931,
+        "month": 3,
+        "day": 5,
+        "precision": "day"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Gandhi Irwin Pact 5 March 1931"
+    },
+    {
+      "id": "second_round_table_1931_12",
+      "title": "Gandhi attended the Second Round Table Conference in London",
+      "date_display": "December 1931",
+      "value": {
+        "year": 1931,
+        "month": 12,
+        "precision": "month"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Second Round Table Conference December 1931 Gandhi"
+    },
+    {
+      "id": "nazis_largest_party_1932",
+      "title": "The Nazi Party became the largest party in the Reichstag",
+      "date_display": "1932",
+      "value": {
+        "year": 1932,
+        "precision": "year"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "Nazis largest party Reichstag 1932"
+    },
+    {
+      "id": "poona_pact_1932_09",
+      "title": "The Poona Pact settled the dispute over separate electorates for the Depressed Classes",
+      "date_display": "September 1932",
+      "value": {
+        "year": 1932,
+        "month": 9,
+        "precision": "month"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Poona Pact September 1932"
+    },
+    {
+      "id": "germany_leaves_league_1933",
+      "title": "Germany withdrew from the League of Nations",
+      "date_display": "1933",
+      "value": {
+        "year": 1933,
+        "precision": "year"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "Germany leaves League of Nations 1933"
+    },
+    {
+      "id": "hitler_chancellor_1933_01_30",
+      "title": "Hitler became Chancellor of Germany",
+      "date_display": "30 January 1933",
+      "value": {
+        "year": 1933,
+        "month": 1,
+        "day": 30,
+        "precision": "day"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "Hitler becomes Chancellor 30 January 1933"
+    },
+    {
+      "id": "fire_decree_1933_02_28",
+      "title": "The Fire Decree suspended civic rights in Germany",
+      "date_display": "28 February 1933",
+      "value": {
+        "year": 1933,
+        "month": 2,
+        "day": 28,
+        "precision": "day"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "Fire Decree 28 February 1933 Germany"
+    },
+    {
+      "id": "enabling_act_1933_03_03",
+      "title": "The Enabling Act established Hitler's dictatorship",
+      "date_display": "3 March 1933",
+      "value": {
+        "year": 1933,
+        "month": 3,
+        "day": 3,
+        "precision": "day"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "Enabling Act 3 March 1933"
+    },
+    {
+      "id": "recovery_begins_1935",
+      "title": "A modest recovery began in many industrial countries after the Great Depression",
+      "date_display": "1935",
+      "value": {
+        "year": 1935,
+        "precision": "year"
+      },
+      "chapter": "The Making of a Global World",
+      "source_pdf": "jess303.pdf",
+      "image_search_term": "economic recovery 1935 Great Depression"
+    },
+    {
+      "id": "rhineland_reoccupied_1936",
+      "title": "Hitler reoccupied the Rhineland",
+      "date_display": "1936",
+      "value": {
+        "year": 1936,
+        "precision": "year"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "Rhineland reoccupied 1936"
+    },
+    {
+      "id": "austria_annexed_1938",
+      "title": "Germany annexed Austria",
+      "date_display": "1938",
+      "value": {
+        "year": 1938,
+        "precision": "year"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "Anschluss Austria 1938"
+    },
+    {
+      "id": "kristallnacht_1938_11",
+      "title": "Kristallnacht marked a major escalation of anti-Jewish violence in Nazi Germany",
+      "date_display": "November 1938",
+      "value": {
+        "year": 1938,
+        "month": 11,
+        "precision": "month"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "Kristallnacht November 1938"
+    },
+    {
+      "id": "poland_invaded_1939_09_01",
+      "title": "Germany invaded Poland, beginning the Second World War in Europe",
+      "date_display": "1 September 1939",
+      "value": {
+        "year": 1939,
+        "month": 9,
+        "day": 1,
+        "precision": "day"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "Germany invades Poland 1 September 1939"
+    },
+    {
+      "id": "tripartite_pact_1940_09",
+      "title": "Germany, Italy, and Japan signed the Tripartite Pact",
+      "date_display": "September 1940",
+      "value": {
+        "year": 1940,
+        "month": 9,
+        "precision": "month"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "Tripartite Pact September 1940"
+    },
+    {
+      "id": "nazi_genocide_begins_1941_06_23",
+      "title": "The mass murder of Jews began under Nazi rule",
+      "date_display": "23 June 1941",
+      "value": {
+        "year": 1941,
+        "month": 6,
+        "day": 23,
+        "precision": "day"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "mass murder of Jews begins 23 June 1941"
+    },
+    {
+      "id": "germany_attacks_russia_1941_07",
+      "title": "German forces attacked Russia in a major turning point of the war",
+      "date_display": "July 1941",
+      "value": {
+        "year": 1941,
+        "month": 7,
+        "precision": "month"
+      },
+      "chapter": "The Making of a Global World",
+      "source_pdf": "jess303.pdf",
+      "image_search_term": "Germany attacks Russia July 1941"
+    },
+    {
+      "id": "us_joins_ww2_1941_12_08",
+      "title": "The United States joined the Second World War",
+      "date_display": "8 December 1941",
+      "value": {
+        "year": 1941,
+        "month": 12,
+        "day": 8,
+        "precision": "day"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "United States joins Second World War 8 December 1941"
+    },
+    {
+      "id": "quit_india_resolution_1942_07_14",
+      "title": "The Congress Working Committee passed the Quit India resolution at Wardha",
+      "date_display": "14 July 1942",
+      "value": {
+        "year": 1942,
+        "month": 7,
+        "day": 14,
+        "precision": "day"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Quit India resolution Wardha 14 July 1942"
+    },
+    {
+      "id": "quit_india_endorsed_1942_08_08",
+      "title": "The All India Congress Committee endorsed the Quit India resolution in Bombay",
+      "date_display": "8 August 1942",
+      "value": {
+        "year": 1942,
+        "month": 8,
+        "day": 8,
+        "precision": "day"
+      },
+      "chapter": "Nationalism in India",
+      "source_pdf": "jess302.pdf",
+      "image_search_term": "Quit India Bombay 8 August 1942"
+    },
+    {
+      "id": "auschwitz_liberated_1945_01_27",
+      "title": "Soviet troops liberated Auschwitz",
+      "date_display": "27 January 1945",
+      "value": {
+        "year": 1945,
+        "month": 1,
+        "day": 27,
+        "precision": "day"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "Auschwitz liberated 27 January 1945"
+    },
+    {
+      "id": "allied_victory_europe_1945_05_08",
+      "title": "Allied victory in Europe marked the defeat of Nazi Germany",
+      "date_display": "8 May 1945",
+      "value": {
+        "year": 1945,
+        "month": 5,
+        "day": 8,
+        "precision": "day"
+      },
+      "chapter": "Nazism and the Rise of Hitler",
+      "source_pdf": "iess303.pdf",
+      "image_search_term": "VE Day 8 May 1945"
+    }
+  ]
+}
